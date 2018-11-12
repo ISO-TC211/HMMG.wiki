@@ -12,6 +12,9 @@ A description of how to connect to the Harmonized Model repository and access it
 
 ## [Stucture of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Structure-of-the-Harmonized-Model)
 A description of the package structure of the Harmonized Model.
+### Tagged values
+Each package has additional tagged values to help identify the individual standard, part and edition:
+[Package tagged values](https://github.com/ISO-TC211/HMMG/wiki/Package-tags-in-the-Harmonized-Model)
 
 
 ## For editors: [Editing the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Editing-the-Harmonized-Model) 
