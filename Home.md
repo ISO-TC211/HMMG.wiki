@@ -10,6 +10,10 @@ A short description of subversion and how it is used for version control in the 
 ## [Connecting to the Harmonized Model Repository](https://github.com/ISO-TC211/HMMG/wiki/Connecting-to-the-Harmonized-Model-Repository)
 A description of how to connect to the Harmonized Model repository and access it in Enterprise Architect.
 
+## [Stucture of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Structure-of-the-Harmonized-Model)
+A description of the package structure of the Harmonized Model.
+
+
 ## For editors: [Editing the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Editing-the-Harmonized-Model) 
 A description on how to work on the Harmonized Model in Enterprise Architect
 
