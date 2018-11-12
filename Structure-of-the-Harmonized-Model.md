@@ -18,5 +18,9 @@ Each standard part/edition package are and shall always be named with a specific
 
 ![Standards package structure](https://github.com/ISO-TC211/HMMG/blob/master/WikiIllustrations/SubStructure.png)
 
+## Tagged values
+Each package has additional tagged values to help identify the individual standard, part and edition:
+[Package tagged values](https://github.com/ISO-TC211/HMMG/wiki/Package-tags-in-the-Harmonized-Model)
+
 ## Modelling
 ISO/TC211 models shall be modelled according to [ISO/TC211 Best Practices for modelling geographic information in UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki).
