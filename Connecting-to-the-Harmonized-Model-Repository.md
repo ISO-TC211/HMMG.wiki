@@ -58,6 +58,8 @@ The dialog will ask for the Version Control Configuration.
 The system will then list all XMI files in the repository.
 > Select isotc211\ISO TC211.xml, and "OK"
 
+> For including OGC standards and other ISO standards (e.g. ISO 639 - Language codes and ISO 3166 Language codes), perform the same process for the files "Other ISO Standards.xml" and "OGC.xml"
+
 ![Get Package](https://github.com/ISO-TC211/HMMG/blob/master/WikiIllustrations/EA_GetPackage.png)
 
 ### 4. Get latest version
