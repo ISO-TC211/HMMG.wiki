@@ -1,7 +1,7 @@
 This section describes how to create an EA editing environment for the harmonized model repository. It assumes that you have already [set up your local working copy of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Connecting-to-the-Harmonized-Model-Repository).
 
 ## Get user privileges
-> If you do not already have a user-name and password for the repository, contact one of [the HMMG convenors](http://www.isotc211.org/organizn.htm#hmmg) for one. It may take a few days to get, and you will recieve an email with further instructions. 
+> If you do not already have a user-name and password for the repository, contact one of the HMMG convenors for one. It may take a few days to get, and you will recieve an email with further instructions. 
 
 ## Store SVN User Information
 * **Note:** This section is based on using the GUI for Tortoise SVN in Microsoft Windows. Similar steps will be applicable for other SVN Clients and operating systems. 
