@@ -4,6 +4,7 @@ This section describes how to create an EA editing environment for the harmonize
 > If you do not already have a user-name and password for the repository, contact one of the HMMG convenors for one:
 * [Mr. Knut Jetlund](mailto:knut.jetlund@vegvesen.no), Norway.
 * [Dr. John R. Herring](mailto:John.Herring@oracle.com), USA
+
 It may take a few days to get, and you will receive an email with further instructions. 
 
 ## Store SVN User Information
