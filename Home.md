@@ -11,6 +11,9 @@ The model is available on [http://iso.sparxcloud.com](http://iso.sparxcloud.com/
 Registered user can log in and edit the model, while all users can view the model in read-only mode. 
 The WebEA Model shows the current model in the cloud repository and will always be up to date. 
 
+### Downloading EA Project
+An Enterprise Architect project with a complete copy of the Harmonized Model is available for download from [the HMMG GitHub](https://github.com/ISO-TC211/HMMG/tree/master/EA). The copy is updated periodically.
+
 ### Reusable Assets
 Parts of the model can be imported and reused in other models as Reusable Assets. GUIDs for model elements are maintained from the old Subversion based repository, which means any existing links from local models to elements from the Harmonized Model remain unchanged. 
 To connect to the asset service: See the user guide for [Reusable Assets](https://sparxsystems.com/enterprise_architect_user_guide/15.0/model_repository/connect_to_asset_service.html). 
