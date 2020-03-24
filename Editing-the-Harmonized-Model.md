@@ -20,13 +20,13 @@ In Windows Explorer:
 The SVN Client will now ask for your user name and password. 
 > Provide user name and password, and select to save the information. 
 
-The SVN Client will lock the selected directory for you only, and store your credidentials (If you try to check out things you do not have write access to, the SVN Client will not let you).
+The SVN Client will lock the selected directory for you only, and store your credentials (If you try to check out things you do not have write access to, the SVN Client will not let you).
 
 But you are not supposed to do any editing in Windows Explorer, so you must release the lock. 
 
 > Right-click on the same directory again, and select "**TortoiseSVN**" and "**Release lock...**"
 
-The SVN Client will now release the lock, but keep your credientials saved. 
+The SVN Client will now release the lock, but keep your credentials saved. 
 
 ## Check out and edit in Enterprise Architect
 > All editing work is done in Enterprise Architect, which communicates with the SVN software. No work on version controlled files and folders should be done outside of Enterprise Architect. 
@@ -38,7 +38,7 @@ Go to the model browser and use the context menu:
 > Package Control → Check Out...
 
 ### Create new models
-New models shall be named according to thes structure described in this article: [Structure of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Structure-of-the-Harmonized-Model), and modelling shall be done according to [ISO/TC211 Best Practices for modelling geographic information in UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki).
+New models shall be named according to the structure described in this article: [Structure of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Structure-of-the-Harmonized-Model), and modelling shall be done according to [ISO/TC211 Best Practices for modelling geographic information in UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki).
 
 ### Check in packages
 When you're done editing, check it back in. In special circumstances it is reasonable to keep something checked out between sessions - but if you always have a net connection, it is not worth the risk. SVN can roll back to (recover) any ‘check-in’ point.

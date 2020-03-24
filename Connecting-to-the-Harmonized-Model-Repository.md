@@ -11,7 +11,7 @@
 
 ####1. Create a directory for the local working copy 
 E.g. _"C:\Standards\ISOTC211"_. And create a subdirectory _"iso"_
-This is the directory where the local copies of the xmi files and directories from the repository will be stored and updated (and edited if you are an editor). 
+This is the directory where the local copies of the XMI files and directories from the repository will be stored and updated (and edited if you are an editor). 
 
 ####2. Perform an SVN Checkout from the repository to your local "iso" directory
 In Windows Explorer: 
@@ -66,7 +66,7 @@ The system will then list all XMI files in the repository.
 There should now be a new package in the model called "ISO TC211", with empty subpackages. It is really an empty shell at this time. 
 ![Empty packages](https://github.com/ISO-TC211/HMMG/blob/master/WikiIllustrations/EA_EmptyPackages.png)
 
-To get the lates version of all packages: Use the same context menu as before:
+To get the latest version of all packages: Use the same context menu as before:
 > Package Control → Get All Latest 
 
 There is an option to load only changed models. This won't make a difference, since all of them are "new". The import should take a while and load all the sub-packages of the model; the model browser is a good indication of what is happening and how far it has gotten, since it is updated when each XMI mentioned in the isotc211 root is loaded. 

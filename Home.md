@@ -37,7 +37,7 @@ For direct access in Enterprise Architect: Select to open a cloud connection, an
 
 Write the user name and password. 
 
-## [Stucture of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Structure-of-the-Harmonized-Model)
+## [Structure of the Harmonized Model](https://github.com/ISO-TC211/HMMG/wiki/Structure-of-the-Harmonized-Model)
 A description of the package structure of the Harmonized Model.
 
 ### Tagged values

@@ -47,7 +47,7 @@ Prefixes used in existing ISO/TC211 models
 | LA|Land Administration|<ul><li>ISO 19152:2012 Land Administration Domain Model (LADM)</li></ul>|
 | LBS|Location Based Services| <ul><li>ISO 19132 Location-based services - Reference model</li></ul> |
 | LC|Land Cover| <ul><li>ISO 19144-2:2012 Classification systems - Part 2: Land Cover Meta Language (LCML)</li></ul> |
-| LE|Lineage Extented| <ul><li>ISO 19115-2:2009 Metadata - Imagery</li><li>ISO 19115-2:2017 Metadata - Part 2: Extensions for acquisition and processing</li></ul> |
+| LE|Lineage Extended| <ul><li>ISO 19115-2:2009 Metadata - Imagery</li><li>ISO 19115-2:2017 Metadata - Part 2: Extensions for acquisition and processing</li></ul> |
 | LE|Linearly Located Event| <ul><li>ISO 19148:2012 Linear Referencing </li></ul> |
 | LI|Lineage| <ul><li>ISO 19115:2003 Metadata</li><li>ISO 19115:2006 Metadata (Corrigendum)</li><li>ISO 19115-1:2014 Metadata - Part 1:Fundamentals</li></ul> |
 | LM|Land Cover Meta Language| <ul><li>ISO 19144-2:2012 Classification systems - Part 2: Land Cover Meta Language (LCML)</li></ul> |
@@ -64,7 +64,7 @@ Prefixes used in existing ISO/TC211 models
 | MM|Multimodal| <ul><li>ISO 19134 Location-based services - Multimodal routing and navigation</li></ul> |
 | MN|Multimodal Navigation| <ul><li>ISO 19134 Location-based services - Multimodal routing and navigation</li></ul> |
 | MS|Map Services| <ul><li>ISO 19128 Web Map Server Interface </li></ul> |
-| MX|Metadata Extention| <ul><li>ISO 19115-2:2009 Metadata - Imagery</li><li>ISO 19139:2007 Metadata - XML Implementation</li><li>ISO 19157:2017 Data Quality Amendment</li></ul> |
+| MX|Metadata Extension| <ul><li>ISO 19115-2:2009 Metadata - Imagery</li><li>ISO 19139:2007 Metadata - XML Implementation</li><li>ISO 19157:2017 Data Quality Amendment</li></ul> |
 | NL|Profile Netherlands|<ul><li>ISO 19152:2012 Land Administration Domain Model (LADM) - The Netherlands Profile</li></ul>|
 | NS|Navigation Services| <ul><li>ISO 19133:2005 Location-based services - Tracking and Navigation</li></ul> |
 | NT|Network| <ul><li>ISO 19133:2005 Location-based services - Tracking and Navigation</li></ul> |
@@ -73,7 +73,7 @@ Prefixes used in existing ISO/TC211 models
 | PI|Place Identifier| <ul><li>ISO 19155:2012 Place Identifier Architecture</li><li>ISO 19155-2:2016 Place Identifier - Part 2:Linking</li></ul> |
 | PS|Positioning Services| <ul><li>ISO 19116:2004 Positioning Services</li></ul> |
 | PT|Profile LADM_PT|<ul><li>ISO 19152:2012 Land Administration Domain Model (LADM) - LADM_PT Profile</li></ul>|
-| PT|Language-characterset localization information| <ul><li>ISO 19115-1:2014 Metadata - Part1: Fundamentals</li><li>ISO 19139:2007 Metadata - XML Implementation</li></ul> |
+| PT|Language - Character Set Localization Information| <ul><li>ISO 19115-1:2014 Metadata - Part1: Fundamentals</li><li>ISO 19139:2007 Metadata - XML Implementation</li></ul> |
 | QE|Quality Extended| <ul><li>ISO 19115-2:2009 Metadata - Imagery</li></ul> |
 | QLD|Profile Queensland|<ul><li>ISO 19152:2012 Land Administration Domain Model (LADM) - Queensland, Australia Profile</li></ul>|
 | RE|Registration| <ul><li>"ISO 19135:2005 Procedures for Registration</li><li>ISO 19135-1:2015 Procedures for Registration</li></ul> |

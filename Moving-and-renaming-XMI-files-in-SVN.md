@@ -13,7 +13,7 @@ Check out the superior package in Enterprise Architect, from the Package Control
 ### 3. Remove from the current package version control
 Uncheck "Control Package" from the Package Control Options
 
-### 4. Add to version control, with correct name and folder for xmi
+### 4. Add to version control, with correct name and folder for XMI
 Check "Control Package" and set XMI Filename. Select to no keep checked out after initial check in. 
 A new XMI file will be created and checked in.
 
@@ -21,7 +21,7 @@ A new XMI file will be created and checked in.
 This must be done to make sure the new package control for the current package is saved in the superior package as well
 
 ## Step 6-8 is done in Windows Explorer
-### 6. Delete new xmi-file in Explorer
+### 6. Delete new XMI file in Explorer
 Select "Delete" from the SVN right click submenu
 
 ### 7. Perform SVN Copy and/or rename from old xmi file to new name and path in Explorer https://tortoisesvn.net/docs/release/TortoiseSVN_en/tsvn-dug-copy.html
