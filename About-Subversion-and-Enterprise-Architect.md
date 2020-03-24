@@ -6,12 +6,12 @@ Subversion can operate across networks, which allows it to be used by people on 
 ### Subversion client software
 There are several clients available for SVN. For using SVN in Enterprise Architect, you need a client with command line control (svn.exe). One broadly used client with both a GUI and command line control is Tortoise SVN: http://tortoisesvn.net/downloads.html.
 
-An other alternative is the CollabNet Subversion Command-Line Client from http://www.collab.net/downloads/subversion. These two alternatives have been tested and will work with with Enterprise Arcitect. There are other clients available as well, and SVN is a 'standard' so most all clients should work - but you have no guarantees. 
+An other alternative is the CollabNet Subversion Command-Line Client from http://www.collab.net/downloads/subversion. These two alternatives have been tested and will work with Enterprise Architect. There are other clients available as well, and SVN is a 'standard' so most all clients should work - but you have no guarantees. 
 
 ### Subversion in Enterprise Architect
 The use and best practices for SVN in Enterprise Architect is described in this white paper: [http://www.sparxsystems.com.au/WhitePapers/Version_Control.pdf](http://www.sparxsystems.com.au/WhitePapers/Version_Control.pdf)
 
-> Enterprise Architect supports SVN through version controlled XMI-files. All work is done in Enterprise Architect, which communicates with the SVN software. No work on version controlled files and folders should be done outside of Enterprise Architect. 
+> Enterprise Architect supports SVN through version controlled XMI files. All work is done in Enterprise Architect, which communicates with the SVN software. No work on version controlled files and folders should be done outside of Enterprise Architect. 
 
 ### The Harmonized model in SVN
 
