@@ -20,7 +20,7 @@ To connect to the asset service: See the user guide for [Reusable Assets](https:
 Apply the following parameters for the connection:
 `Name: iso_in_the_cloud`
 `Protocol: http`
-`Server: 104.130.217.178`
+`Server: iso.sparxcloud.com`
 `Port: 804`
 `Model Name: iso `
 
@@ -31,7 +31,7 @@ Important note for standards in development: Additional packages with only the s
 For direct access in Enterprise Architect: Select to open a cloud connection, and apply the following parameters:
 `Name: iso_in_the_cloud`
 `protocol:http`
-`address:104.130.217.178`
+`address:iso.sparxcloud.com`
 `port:804`
 `Data Source=iso`
 
